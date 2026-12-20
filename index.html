@@ -133,7 +133,7 @@
       <div class="step-head">
         <span class="step-num">Step 3</span>
         <h2>Stop arms and hands from clipping</h2>
-        <p>Copying joint angles straight onto a half-size rig drives arms straight through the chest and skirt. Drag the line to compare.</p>
+        <p>Copying joint angles straight onto a half-size rig drives arms straight through the chest and skirt.</p>
       </div>
 
       <div class="tabs" role="tablist" aria-label="Clearance moments">
@@ -143,28 +143,21 @@
         <button type="button" class="tab" role="tab" aria-selected="false" data-cmp="f164">Cheek tilt</button>
       </div>
 
-      <div class="cmp-layout">
-        <div class="cmp-main">
-          <div class="ba-box" id="ba-box" style="--split: 50%;">
-            <img id="ba-after" src="assets/elf/elf_cmp_f063_after.jpg" alt="Teal Elf with intent-retarget clearance">
-            <div class="ba-before-wrap">
-              <img id="ba-before" src="assets/elf/elf_cmp_f063_before.jpg" alt="Teal Elf with direct FK clipping through chest">
-            </div>
-            <div class="ba-line" aria-hidden="true">
-              <div class="ba-knob">&#8596;</div>
-            </div>
-          </div>
-          <div class="ba-labels">
-            <span><i class="dot dot-bad"></i>Direct FK (clips)</span>
-            <span><i class="dot dot-good"></i>intent-retarget (clear)</span>
-          </div>
-        </div>
-        <aside class="cmp-side">
-          <div class="media-box src-thumb"><img id="cmp-src" src="assets/elf/elf_cmp_f063_src.jpg" alt="Matching source video frame"></div>
-          <span class="src-cap">Source video frame</span>
-          <p id="cmp-note">Direct FK shoves both arms straight through the chest. intent-retarget keeps both crossed forearms and gloved hands clearly in front.</p>
-        </aside>
+      <div class="trio-cmp">
+        <figure class="trio-card">
+          <div class="media-box trio-img"><img id="cmp-src" src="assets/elf/elf_cmp_f063_src.jpg" alt="Source video frame"></div>
+          <figcaption><i class="dot dot-src"></i>Source video</figcaption>
+        </figure>
+        <figure class="trio-card">
+          <div class="media-box trio-img"><img id="ba-before" src="assets/elf/elf_cmp_f063_before.jpg" alt="Direct FK clipping on Teal Elf"></div>
+          <figcaption><i class="dot dot-bad"></i>Direct FK (clips)</figcaption>
+        </figure>
+        <figure class="trio-card is-good">
+          <div class="media-box trio-img"><img id="ba-after" src="assets/elf/elf_cmp_f063_after.jpg" alt="intent-retarget clean pose on Teal Elf"></div>
+          <figcaption><i class="dot dot-good"></i>intent-retarget</figcaption>
+        </figure>
       </div>
+      <p class="cmp-note" id="cmp-note">Direct FK shoves both arms straight through the chest. intent-retarget keeps both crossed forearms and gloved hands clearly in front.</p>
     </section>
 
     <!-- Step 4: Practical Quick Start (3 tiny copyable cards) -->
