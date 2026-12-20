@@ -36,8 +36,8 @@
       </div>
       <div class="hero-cols" aria-hidden="true">
         <span>1. Phone video</span>
-        <span>2. 3D body</span>
-        <span>3. Teal Elf</span>
+        <span>2. Direct FK (clips)</span>
+        <span>3. intent-retarget</span>
       </div>
       <div class="controls-row">
         <button type="button" class="mini-btn" id="vid-toggle" aria-pressed="false">Pause</button>
@@ -132,36 +132,37 @@
     <section class="step" id="step-3">
       <div class="step-head">
         <span class="step-num">Step 3</span>
-        <h2>Stop hands from clipping the skirt</h2>
-        <p>Copying joint angles straight onto a smaller character drives hands into the dress and pouch. Drag the line to compare.</p>
+        <h2>Stop arms and hands from clipping</h2>
+        <p>Copying joint angles straight onto a half-size rig drives arms straight through the chest and skirt. Drag the line to compare.</p>
       </div>
 
       <div class="tabs" role="tablist" aria-label="Clearance moments">
-        <button type="button" class="tab is-active" role="tab" aria-selected="true" data-cmp="f045">Skirt poke</button>
-        <button type="button" class="tab" role="tab" aria-selected="false" data-cmp="f090">Wrist clear</button>
-        <button type="button" class="tab" role="tab" aria-selected="false" data-cmp="f165">Head tilt</button>
+        <button type="button" class="tab is-active" role="tab" aria-selected="true" data-cmp="f063">X-cross chest</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-cmp="f124">Raised palm</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-cmp="f011">Hop &amp; skirt</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-cmp="f164">Cheek tilt</button>
       </div>
 
       <div class="cmp-layout">
         <div class="cmp-main">
           <div class="ba-box" id="ba-box" style="--split: 50%;">
-            <img id="ba-after" src="assets/elf/elf_cmp_f045_after.jpg" alt="Teal Elf with geometry-aware clearance">
+            <img id="ba-after" src="assets/elf/elf_cmp_f063_after.jpg" alt="Teal Elf with intent-retarget clearance">
             <div class="ba-before-wrap">
-              <img id="ba-before" src="assets/elf/elf_cmp_f045_before.jpg" alt="Teal Elf with direct angle copy clipping">
+              <img id="ba-before" src="assets/elf/elf_cmp_f063_before.jpg" alt="Teal Elf with direct FK clipping through chest">
             </div>
             <div class="ba-line" aria-hidden="true">
               <div class="ba-knob">&#8596;</div>
             </div>
           </div>
           <div class="ba-labels">
-            <span><i class="dot dot-bad"></i>Direct copy (clips)</span>
+            <span><i class="dot dot-bad"></i>Direct FK (clips)</span>
             <span><i class="dot dot-good"></i>intent-retarget (clear)</span>
           </div>
         </div>
         <aside class="cmp-side">
-          <div class="media-box src-thumb"><img id="cmp-src" src="assets/elf/elf_cmp_f045_src.jpg" alt="Matching 3D body pose"></div>
-          <span class="src-cap">Matching 3D body pose</span>
-          <p id="cmp-note">Direct copy pushes the left hand right through the teal skirt. Adding mesh clearance keeps the wrist and fingers cleanly in front.</p>
+          <div class="media-box src-thumb"><img id="cmp-src" src="assets/elf/elf_cmp_f063_src.jpg" alt="Matching source video frame"></div>
+          <span class="src-cap">Source video frame</span>
+          <p id="cmp-note">Direct FK shoves both arms straight through the chest. intent-retarget keeps both crossed forearms and gloved hands clearly in front.</p>
         </aside>
       </div>
     </section>

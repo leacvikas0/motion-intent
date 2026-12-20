@@ -87,25 +87,31 @@
   if (yawSlider) yawSlider.addEventListener("input", updateYaw);
   updateYaw();
 
-  // Step 3: Before / After clearance drag slider on Teal Elf
+  // Step 3: Before / After clearance drag slider on clean Teal Elf v5
   const CMP = {
-    f045: {
-      before: "assets/elf/elf_cmp_f045_before.jpg",
-      after: "assets/elf/elf_cmp_f045_after.jpg",
-      src: "assets/elf/elf_cmp_f045_src.jpg",
-      note: "Direct copy pushes the left hand right through the teal skirt. Adding mesh clearance keeps the wrist and fingers cleanly in front.",
+    f063: {
+      before: "assets/elf/elf_cmp_f063_before.jpg",
+      after: "assets/elf/elf_cmp_f063_after.jpg",
+      src: "assets/elf/elf_cmp_f063_src.jpg",
+      note: "Direct FK shoves both arms straight through the chest. intent-retarget keeps both crossed forearms and gloved hands clearly in front.",
     },
-    f090: {
-      before: "assets/elf/elf_cmp_f090_before.jpg",
-      after: "assets/elf/elf_cmp_f090_after.jpg",
-      src: "assets/elf/elf_cmp_f090_src.jpg",
-      note: "On wider swings, direct copy traps the wrist behind the hem. With clearance solved, both gloved hands stay fully readable.",
+    f124: {
+      before: "assets/elf/elf_cmp_f124_before.jpg",
+      after: "assets/elf/elf_cmp_f124_after.jpg",
+      src: "assets/elf/elf_cmp_f124_src.jpg",
+      note: "Direct FK buries the left hand under the skirt hem and hides the raised palm behind the bangs. intent-retarget clears both.",
     },
-    f165: {
-      before: "assets/elf/elf_cmp_f165_before.jpg",
-      after: "assets/elf/elf_cmp_f165_after.jpg",
-      src: "assets/elf/elf_cmp_f165_src.jpg",
-      note: "Keeps the tilted head balanced over the collar while both pointing gestures remain open and separated from the sleeves.",
+    f011: {
+      before: "assets/elf/elf_cmp_f011_before.jpg",
+      after: "assets/elf/elf_cmp_f011_after.jpg",
+      src: "assets/elf/elf_cmp_f011_src.jpg",
+      note: "During the hop, radial waist-hinged skirt clearance (8 bones, zero femur weights) keeps the pleated teal skirt clean with hands outside.",
+    },
+    f164: {
+      before: "assets/elf/elf_cmp_f164_before.jpg",
+      after: "assets/elf/elf_cmp_f164_after.jpg",
+      src: "assets/elf/elf_cmp_f164_src.jpg",
+      note: "Direct FK drives the right sleeve across her nose and eyes. intent-retarget preserves the head tilt and lifts the face cleanly open.",
     },
   };
 
